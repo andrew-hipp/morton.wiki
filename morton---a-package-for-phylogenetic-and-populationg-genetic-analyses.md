@@ -1,0 +1,1 @@
+The ```morton``` package is a hodgepodge of functions that I use we use in our work and may be of general use to others. Current work on the package is focused on documenting the functions we have written to date so that they can be used by others.
