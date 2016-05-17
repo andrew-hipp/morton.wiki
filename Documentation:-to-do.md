@@ -9,6 +9,7 @@
 * refine.fasta
 
 ### Andrew
+#### for Carex
 * add.data.to.tips
 * color.tips.by.element
 * fas2bin
@@ -26,3 +27,14 @@
 * summary.by.elements
 * tidyName
 * tips.expected
+
+#### Older functions
+* beta.phylo
+* beastITSdating
+* evenUp
+* gls.r.squared
+* haversine
+* mantelMultiple
+* neiD
+* rate.change
+* tax2tree
